@@ -1,0 +1,18 @@
+/* Printing a quote: the drawing and the price, nothing to click */
+@media print {
+  @page { margin: 14mm; }
+  :root { background: #fff; font-size: 12px; }
+  .app-header, .no-print, .ws-side, .zoom-controls, .canvas-foot, .view-3d-tools, .resize-handle, .corner-dot { display: none !important; }
+  .ws-toolbar { position: static; height: auto; padding: 0 0 10px; border-bottom: 1px solid #999; background: none; }
+  .ws-name { border: 0; padding: 0; font-size: 18px; }
+  .ws-meta { display: inline !important; }
+  .workspace, .ws-body, .ws-main { display: block; height: auto !important; overflow: visible !important; }
+  .ws-main { padding: 12px 0 0; }
+  .canvas-panel, .panel { border: 0; box-shadow: none; }
+  .canvas-svg { max-height: 120mm; }
+  .quote { padding: 0; break-inside: avoid; }
+  .present { padding: 0; }
+  .present-grid { grid-template-columns: 1.4fr 1fr; gap: 16px; }
+  .present-view .view-3d { height: 90mm; }
+  .page { padding: 0; }
+}
